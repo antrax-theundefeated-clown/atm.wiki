@@ -1,0 +1,1 @@
+This project basically explains how to connect to a local database, in this case Oracle Database 10G. It is an ATM simulation program which does its job to manipulate data in the database using a UI creating using Java.
